@@ -53,7 +53,7 @@ OLLAMA_MODEL_TRIAGE = os.environ.get("OLLAMA_MODEL_TRIAGE", "gpt-oss:20b")
 # enough, it 403s the same as no header at all. This one string fixes that
 # source outright; it's harmless to send to every other source too.
 USER_AGENT = os.environ.get(
-    "CI_USER_AGENT", "compete-intel-agent ravinder.dell.singh@gmail.com")
+    "CI_USER_AGENT", "compete-intel-agent/1.0 (+https://github.com/)")
 
 # Fallback for sources that block direct fetches outright (e.g. a site that
 # blocks the runner's IP range rather than anything about the request) --
